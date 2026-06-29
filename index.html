@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kanban Drag & Drop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Kanban Board</h1>
+
+<div class="input-box">
+  <input type="text" id="taskInput" placeholder="Enter task">
+  <button onclick="addTask()">Add Task</button>
+</div>
+
+<div class="board">
+
+  <div class="column" ondragover="allowDrop(event)" ondrop="drop(event, 'todo')">
+    <h2>To Do</h2>
+    <div id="todo"></div>
+  </div>
+
+  <div class="column" ondragover="allowDrop(event)" ondrop="drop(event, 'doing')">
+    <h2>Doing</h2>
+    <div id="doing"></div>
+  </div>
+
+  <div class="column" ondragover="allowDrop(event)" ondrop="drop(event, 'done')">
+    <h2>Done</h2>
+    <div id="done"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
